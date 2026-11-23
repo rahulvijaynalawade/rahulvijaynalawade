@@ -8,7 +8,7 @@
 - 🎓 Computer Engineering Student  
 - 🔭 Working on Full Stack Projects  
 - 🌱 Learning Advanced Backend Development  
-- 💡 Solved 150+ DSA Problems  
+- 💡 Solved 300+ DSA Problems  
 
 ---
 
