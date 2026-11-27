@@ -49,7 +49,6 @@ My experience includes implementing business logic, developing RESTful services,
 ### Java Backend Developer — SmartMatrix Digital Services Pvt. Ltd.
 **August 2025 – Present**
 
-Working on enterprise telecom applications involving backend development, business logic, REST API integration, database operations, and microservices communication.
 
 **Key contributions and responsibilities:**
 - Developed RESTful APIs and backend services using Java and Spring Boot.
