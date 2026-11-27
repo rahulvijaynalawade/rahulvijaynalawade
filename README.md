@@ -1,7 +1,5 @@
-from pathlib import Path
-import pypandoc
 
-markdown = r"""<h1 align="center">Hi, I'm Rahul Nalawade 👋</h1>
+<h1 align="center">Hi, I'm Rahul Nalawade 👋</h1>
 
 <h3 align="center">Java Full Stack Developer | Java | Spring Boot | Microservices | React.js</h3>
 
