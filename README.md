@@ -100,6 +100,38 @@ cPOS is a telecom activation platform supporting subscriber onboarding and activ
 
 > These are summaries of my professional project experience. Detailed implementation and client-specific source code are not published here.
 
+
+🚀 Projects
+3. Talent Acquisition Portal
+Technologies: React.js, Java, Spring Boot, REST APIs, database
+technologies.
+- Built a full-stack job portal connecting recruiters and job seekers.
+- Implemented role-based authentication for Admin, Recruiter, and Job
+  Seeker roles.
+- Developed REST APIs for job-related operations.
+- Supported candidate applications and recruitment workflows.
+
+4. Journal Web Application
+Technologies: Spring Boot, Spring Security, MongoDB.
+- Developed a backend application using Spring Boot.
+- Implemented secure authentication using Spring Security.
+- Used MongoDB for data storage.
+
+5. Hangman Game App
+Technologies: HTML, CSS, JavaScript, React.js, Bootstrap.
+- Created an interactive Hangman game with engaging gameplay.
+- Designed a smooth and responsive user experience.
+- Implemented game logic for real-time word guessing and feedback.
+
+
+6. Library Management System
+Technologies: Java, Spring Boot, database technologies.
+- Developed a full-stack application to manage library operations such
+  as book issuance, returns, and user records.
+- Built backend support for data storage and transaction processing.
+- Designed the application to reduce manual work and improve access to
+  library information.
+
 ## Education
 
 **Bachelor of Computer Science**  
